@@ -1,16 +1,13 @@
-## Hi there 👋
+# Good morning, I'm MochaMiller
 
-<!--
-**MochaMiller/MochaMiller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer. Hello, world.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📚 Learning Swift and Scala
+- 🔨 Building a static site generator
+- 📍 Based in Cologne, Germany
+- 🎯 Interested in automation and testing
+- Zig
+- Python, Go & Rust
+- Java & Kotlin
+- HTML & CSS
+- TypeScript
